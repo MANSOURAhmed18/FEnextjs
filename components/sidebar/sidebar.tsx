@@ -82,7 +82,7 @@ export const SidebarWrapper = () => {
                         href="/fuel-costs"
                      />
                      <SidebarItem
-                        isActive={router.pathname === '/assignments'}
+                        isActive={router.pathname === '/daily-assignments'}
                         title="Daily Assignments"
                         icon={<AssignmentIcon />}
                         href="/assignments"
