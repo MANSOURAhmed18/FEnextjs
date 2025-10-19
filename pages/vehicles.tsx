@@ -16,7 +16,7 @@ export interface VehiculeData {
 
 const VehiclesPage = () => {
   const [vehicles, setVehicles] = useState<VehiculeData[]>([]);
-  const API_URL = 'http://localhost:3000/vehicule'; 
+  const API_URL = `${process.env.NEXT_PUBLIC_API_URL}/vehicule`;
 
   // Load all vehicles
   const fetchVehicles = async () => {
